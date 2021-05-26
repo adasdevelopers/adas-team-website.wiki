@@ -19,8 +19,8 @@
 
 # Components
 * [x] replace className="page-title" with header tag -dh
-* [] fix floating Home link on Navigation (20min) - Debbie
-* [] make link bolded when active (on current page) (5min) - Debbie
+* [ ] fix floating Home link on Navigation (20min) - Debbie
+* [ ] make link bolded when active (on current page) (5min) - Debbie
 
 ***
 
