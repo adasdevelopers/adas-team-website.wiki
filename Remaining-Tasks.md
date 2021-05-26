@@ -1,8 +1,8 @@
 # General
-* [] testing (4 hours) - Nana and Debbie
-* [] deployment on github pages (20 min) - Nana
+- [] testing (4 hours) - Nana and Debbie
+- [] deployment on github pages (20 min) - Nana
 * [] create header component to accept h1 (title) and h5 (subtitle) text as props (20 min) - Debbie
-* [x] add comments to each .js file -dh
+- [x] add comments to each .js file -dh
 * [] create styling wiki on github wiki -dh
 * [] ensure keyboard accessibility on every page -dh
 * [] last-minute aesthetic/styling fixes (1 hour) - Debbie and Nana
